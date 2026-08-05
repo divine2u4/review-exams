@@ -1,0 +1,30 @@
+PDF 考試神器 — 如何在本機執行
+================================
+
+【方法一】雙擊啟動（Windows 最簡單）
+  1. 雙擊資料夾內的 start-dev.bat
+  2. 等待出現「Local: http://localhost:5173/」
+  3. 用瀏覽器開啟 http://localhost:5173
+
+【方法二】命令列
+  1. 在此資料夾開啟 PowerShell 或 CMD
+  2. 第一次請先執行:
+       npm install
+  3. 啟動:
+       npm run dev
+     或:
+       npm start
+  4. 瀏覽器開啟 http://localhost:5173
+
+【必要條件】
+  - 已安裝 Node.js 18 或以上: https://nodejs.org/
+  - 不要用檔案總管直接雙擊 index.html（必須透過上面的開發伺服器）
+
+【常見錯誤】
+  - 「Missing script: start」→ 請用 npm run dev 或重新拉取最新 package.json
+  - 「npm 不是內部或外部命令」→ 請安裝 Node.js 並重開終端機
+  - 畫面空白 → 按 F12 看主控台錯誤，確認網址是 localhost:5173 而非 file://
+
+【正式打包預覽】
+  npm run build
+  npm run preview

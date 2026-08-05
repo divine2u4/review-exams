@@ -1,0 +1,6 @@
+{
+  "name": "PDF",
+  "description": "OCR 劃選 模板 刷題練習工具",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
